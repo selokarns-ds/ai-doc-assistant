@@ -1,0 +1,11 @@
+﻿streamlit
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+langchain-chroma
+langchain-google-genai
+langchain-community
+langchain-text-splitters
+pypdf
+chromadb
